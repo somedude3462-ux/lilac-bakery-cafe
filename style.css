@@ -90,6 +90,41 @@ header {
     color: #FFFFFF;
     border-radius: 4px;
 }
+/* About Section */
+#About {
+    background-color: #ffffff;
+    padding: clamp(64px, 8vw, 110px) 24px;
+    text-align: center;
+    border-bottom: 1px solid #ede6f3;
+}
+
+#About h2 {
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2d2732;
+    margin: 0 auto 24px;
+}
+
+#About h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: #c4b2d8;
+    margin: 16px auto 0;
+}
+
+#About p {
+    font-family: "Montserrat", Arial, sans-serif;;
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: clamp(1rem, 1.4vw, 1.125rem);
+    line-height: 1.9;
+    color: #5f5668;
+}
 #Menu {
     max-width: 1000px;
     margin: 60px auto;
